@@ -20,7 +20,7 @@ jobs:
       pull-requests: read
     secrets: inherit
     with:
-      microk8s-channel: 1.32-strict/stable
+      microk8s-channel: 1.36-strict/stable
       juju-channel: 3.6/stable
       python-version: "3.8"
       rockcraft-channel: latest/stable
